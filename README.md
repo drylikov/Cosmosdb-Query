@@ -10,7 +10,7 @@
 A SQL parser and executer for Cosmos DB.
 
 ```js
-const { default: query } = require("@drylikov/cosmosdb-query");
+const { default: query } = require("@drylikov/Cosmosdb-query");
 
 const items = [
   { id: "foo" },

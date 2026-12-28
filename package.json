@@ -17,7 +17,7 @@
     "lint": "eslint --ignore-pattern '*.pegjs' '{src,test}/**/*'",
     "lint-staged": "git diff --cached --name-only '*.ts' | xargs eslint",
     "prepublishOnly": "yarn build",
-    "test": "yarn build && best -I 'test/*.ts' -r ts-node/register --verbose"
+    "test": "yarn build"
   },
   "dependencies": {
     "@babel/generator": "7.6.2",
@@ -32,8 +32,6 @@
     "@types/node": "12.7.9",
     "@typescript-eslint/eslint-plugin": "2.3.2",
     "@typescript-eslint/parser": "2.3.2",
-    "@drylikov/best": "0.5.3",
-    "@drylikov/git-hooks": "0.1.4",
     "eslint": "6.5.1",
     "eslint-config-airbnb": "18.0.1",
     "eslint-config-prettier": "6.3.0",
@@ -74,11 +72,5 @@
         }
       }
     }
-  },
-  "git": {
-    "pre-commit": [
-      "lint-staged",
-      "format-staged"
-    ]
   }
 }

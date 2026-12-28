@@ -1,7 +1,7 @@
 # Cosmosdb Query
 
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+<a href="https://github.com/drylikov/Cosmosdb-Query/actions/workflows/ci.yml"><img src="https://github.com/drylikov/Cosmosdb-Query/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
 [![for Cosmos DB](https://img.shields.io/badge/for-Cosmos%20DB-0078D4?logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/azure/cosmos-db/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](tsconfig.json)
 [![npm version](https://img.shields.io/npm/v/@drylikov/cosmosdb-query.svg)](https://www.npmjs.com/package/@drylikov/cosmosdb-query)

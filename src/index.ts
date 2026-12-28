@@ -1,5 +1,5 @@
 /* eslint-disable no-underscore-dangle */
-import generate from "@babel/generator";
+import generate from "@drylikov/generator";
 import containsPartitionKeys from "./contains-partition-keys";
 import execute from "./executor";
 import { parse, SyntaxError } from "./parser"; // eslint-disable-line import/no-unresolved

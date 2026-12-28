@@ -1,4 +1,4 @@
-import traverse from "@babel/traverse";
+import traverse from "@drylikov/traverse";
 import * as aggregateFunctions from "./aggregate-functions";
 // @ts-ignore
 import { SyntaxError } from "./parser"; // eslint-disable-line import/no-unresolved
